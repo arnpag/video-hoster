@@ -1,3 +1,11 @@
 spring:
   application:
     name: video-hoster
+  datasource: 
+    driver-class-name: org.postgresql.Driver
+    url: "jdbc:postgresql://localhost:5432/video-hoster"
+    username: postgres
+    password: postgres
+  session:
+    jdbc:
+      initialize-schema: always
