@@ -9,3 +9,6 @@ spring:
   session:
     jdbc:
       initialize-schema: always
+app:
+  video_upload:
+    rootLocation: /Users/aaron/Projects/video-hoster/data
